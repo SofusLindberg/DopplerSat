@@ -4,6 +4,13 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-11-30 — FL Plugin Host 1.05: synthernes indstillingsvinduer som i FL (intet ændret i Pitch Bend Texture)
+
+- Brugeren (billeder af 3x Osc's Envelope-vindue, Misc-vindue og TRACK): "Dette er indstillignsvinduerne til synths. Indstillingsvinduerne skal tilsvar dette fuldstændigt. Eneste undtagelse er, at vi ikke skal bruger at kunne route til et track (billede 3) [...]", og "fortsæt" flere gange. Den 27-11 bad brugeren også om FLEX's kundepakker med sin FL-licens; det blev ikke lavet (licenstjekket omgås ikke, se `../FLPluginHost/FREMDRIFT.md`).
+- Lavet i `../FLPluginHost` som "FL Plugin Host 1.05" + "FL Plugin Host Synth 1.05" (installeret og verificeret): 3x Osc, BeepMap, Fruit Kick og DX10 viser FL's egen Envelope-side, de andre FL-instrumenter en genskabt side, og Misc og toolbaren er genskabt efter billederne. Bølgeform-fanen mangler. Tre alvorlige fejl i 1.02–1.04 er rettet: alle FL-instrumenter spillede 5 oktaver for højt, envelopes i 3x Osc m.fl. stod stille, og Mod X stod forkert i 1.04. **Brug ikke FL-instrumenter i 1.02–1.04.** Drumaxx spiller også (den var fejlagtigt meldt tavs i demo). Detaljer i `../FLPluginHost/FREMDRIFT.md`.
+
+---
+
 ## 2026-11-27 (2) — FL Plugin Host: alle FLEX-pakker testet (intet ændret i Pitch Bend Texture)
 
 - Brugeren: "få alle gratis pakker i flex til at virke. Både de, der installeret i fremtiden, og de, der allerede er installeret nu på computeren." og "virker flex-pakkerne i FL Studio, så skal de også virke i wrapperen i Ableton (og andre daw's)".
