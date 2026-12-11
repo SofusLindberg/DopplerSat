@@ -4,6 +4,14 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-11 — Nyt plugin: Double Grit 1.01 (intet ændret i Pitch Bend Texture)
+
+- Brugeren: "Hvad kunne være et interessant plugin at skabe nu? Er vild med noget distortion, der bare lyder pisse lækkert, specielt på en vokal." Claude foreslog tre idéer: en vokal-saturator med "ren mætning", en pitch-følgende overtone-generator og en stereo-dobbelt-distortion.
+- Brugeren: "Lav ide 3. Med både en mono og stereo-funktion på selve effekten, hvis man ønsker effekten uden at få det i stereo."
+- Lavet i `../DoubleGrit` som "Double Grit 1.01" (arbejdsnavn; eget lokalt git-repo, intet GitHub-repo endnu). Det er installeret og verificeret med filhash. To forvrængninger (A og B) med hver sin timing, som to takes. Stereo: A venstre, B højre. Mono: A + B i begge kanaler, uden ekstra bredde. Detaljer i `../DoubleGrit/FREMDRIFT.md`.
+
+---
+
 ## 2026-11-30 — FL Plugin Host 1.05: synthernes indstillingsvinduer som i FL (intet ændret i Pitch Bend Texture)
 
 - Brugeren (billeder af 3x Osc's Envelope-vindue, Misc-vindue og TRACK): "Dette er indstillignsvinduerne til synths. Indstillingsvinduerne skal tilsvar dette fuldstændigt. Eneste undtagelse er, at vi ikke skal bruger at kunne route til et track (billede 3) [...]", og "fortsæt" flere gange. Den 27-11 bad brugeren også om FLEX's kundepakker med sin FL-licens; det blev ikke lavet (licenstjekket omgås ikke, se `../FLPluginHost/FREMDRIFT.md`).
