@@ -12,6 +12,13 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-11 (1) — Sidechain Shaper 1.00 lavet i sin egen projektmappe (intet ændret i Pitch Bend Texture)
+
+- Brugeren (med billede af FL Studios Envelope): "Jeg har brug for et sidechain-plugin, der både kan forme lyden med og uden at reagere på et input (som f.eks et kick). Lydens formning kan triggers både af rytme indenfor den valgte bpm, baseret på manuelt indstillet tid (uden hensyn til bpm) og fra input fra en anden lydkilde (f.eks et kick). Faktisk skal "sidechain" dykket kunne formes ligesom med en ASDR (se billede 1)", og undervejs: "lav kun de elementer af ASDR, der reelt giver mening til at forme lyden til sidechain-effekt".
+- Lavet i `../SidechainShaper` (eget git, intet GitHub-repo endnu) som "Sidechain Shaper 1.00" (plugin-kode K100, installeret og verificeret med filhash): Trigger Sync / Time / Audio, dykket med Delay, Attack, Hold, Release, Tension og Depth (ingen Decay / Sustain). Detaljer i `../SidechainShaper/FREMDRIFT.md`.
+
+---
+
 ## 2026-11-30 — FL Plugin Host 1.05: synthernes indstillingsvinduer som i FL (intet ændret i Pitch Bend Texture)
 
 - Brugeren (billeder af 3x Osc's Envelope-vindue, Misc-vindue og TRACK): "Dette er indstillignsvinduerne til synths. Indstillingsvinduerne skal tilsvar dette fuldstændigt. Eneste undtagelse er, at vi ikke skal bruger at kunne route til et track (billede 3) [...]", og "fortsæt" flere gange. Den 27-11 bad brugeren også om FLEX's kundepakker med sin FL-licens; det blev ikke lavet (licenstjekket omgås ikke, se `../FLPluginHost/FREMDRIFT.md`).
