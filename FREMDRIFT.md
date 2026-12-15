@@ -4,6 +4,14 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-15 (2) — Link Downloader 1.02 og 1.03, flyttet (intet ændret i Pitch Bend Texture)
+
+- Link Downloader ligger nu i `../Claude Youtube video downloader` sammen med sine genveje (brugeren: "Sørg for at rydde op, så koden ligger i samme mappe som ikon-genvejene"). `../LinkDownloader` findes ikke længere.
+- 1.02 retter 403 fra YouTube, og 1.03 lader brugeren skrive sit eget filnavn. Detaljer står i den mappes `FREMDRIFT.md`.
+- GitHub venter efter brugerens ønske ("vi venter lige med Github"). Derfor er denne post kun committet lokalt.
+
+---
+
 ## 2026-12-15 — Nyt program: Link Downloader 1.01 (intet ændret i Pitch Bend Texture)
 
 - Brugeren: "Kan du bygge et stykke software, hvor man downloade videoen eller lyden fra et Youtube-klip ved at paste linket? Med mulighed for at vælge, hvilket video- eller lydformat, der skal downloades som. Kan dette gøres, uden at ens IP's adresse bliver bundet op på noget ulovligt, med andre ord, at ens IP-adresse skjules fuldstændigt i download-processen?", "softwaret skal virke til Windows 11, det skal være et seperat stykke software, ikke et VST", "du skal ikke hente noget gratis open soruce [...] Du skal selv programmere det", "fremover downloader du INTET, uden at spørge mig om lov!! Og det gælder alle projekter!" og "Opslag på nettet gør du gennem din egen server, aldrig igennem min browser eller computer."
