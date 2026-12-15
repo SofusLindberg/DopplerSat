@@ -4,6 +4,21 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-15 (3) — Sidechain Shaper 1.01 (i egen projektmappe; intet ændret i Pitch Bend Texture)
+
+- Brugeren: "1) volume må gerne kunne dykke endnu lavere ned. F.eks hele vejen til ikke-hørbar lyd. 2) Audio er lidt misforstået. Den skal ikke reagere på sin egen lyd og threshold, men reagere på det input, der er routet til kanalen. F.eks. signalet fra et kick på en anden kanal."
+- Lavet i `../SidechainShaper` som "Sidechain Shaper 1.01" (K101, installeret og verificeret med filhash): dykket i dB med Depth ned til -inf, og Audio genkender og ignorerer sporets egen lyd på sidekæden (Threshold beholdt). Detaljer i `../SidechainShaper/FREMDRIFT.md`.
+
+---
+
+## 2026-12-15 (3) — Double Grit 1.02: ingen flanger ved Width under 100 % (intet ændret i Pitch Bend Texture)
+
+- Brugeren: "med width på 50% lyder det som om, at de to spor cancellerer hinanden lidt? Laver en form for flanger effekt?" Ja: i 1.01 blandede Width under 100 % og Mono de to takes i samme kanal med hver sin vandrende forsinkelse (et kamfilter, der flytter sig).
+- 1.02 i `../DoubleGrit`: begge forvrængninger i en kanal spiller nu på samme tidspunkt, og Width trækker timing og forvrængning sammen. Testet (nyt kamfilter-tjek: 1.01 svingede 6–25 dB, 1.02 0,07 dB), installeret ved siden af 1.01 og verificeret med filhash. Detaljer i `../DoubleGrit/FREMDRIFT.md`.
+- Committet lokalt, ikke pushet, ligesom posten nedenfor (GitHub venter efter brugerens ønske).
+
+---
+
 ## 2026-12-15 (2) — Link Downloader 1.02 og 1.03, flyttet (intet ændret i Pitch Bend Texture)
 
 - Link Downloader ligger nu i `../Claude Youtube video downloader` sammen med sine genveje (brugeren: "Sørg for at rydde op, så koden ligger i samme mappe som ikon-genvejene"). `../LinkDownloader` findes ikke længere.
