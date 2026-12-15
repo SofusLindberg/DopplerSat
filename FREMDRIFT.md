@@ -4,6 +4,13 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-15 — Nyt program: Link Downloader 1.01 (intet ændret i Pitch Bend Texture)
+
+- Brugeren: "Kan du bygge et stykke software, hvor man downloade videoen eller lyden fra et Youtube-klip ved at paste linket? Med mulighed for at vælge, hvilket video- eller lydformat, der skal downloades som. Kan dette gøres, uden at ens IP's adresse bliver bundet op på noget ulovligt, med andre ord, at ens IP-adresse skjules fuldstændigt i download-processen?", "softwaret skal virke til Windows 11, det skal være et seperat stykke software, ikke et VST", "du skal ikke hente noget gratis open soruce [...] Du skal selv programmere det", "fremover downloader du INTET, uden at spørge mig om lov!! Og det gælder alle projekter!" og "Opslag på nettet gør du gennem din egen server, aldrig igennem min browser eller computer."
+- Lavet i `../LinkDownloader` (eget lokalt git, intet GitHub-repo) som et selvstændigt Windows-program i C# uden open source: egen YouTube-klient og egne MP4-, MKV-, WEBM-, OPUS-, FLAC- og WAV-skrivere, MP3 via Windows' egne codecs. Alt er testet offline (intet netværk); selve YouTube-delen er ikke prøvet mod YouTube. Reglen om ingen downloads uden lov står nu i `~/.claude/CLAUDE.md` for alle projekter. Detaljer i `../LinkDownloader/FREMDRIFT.md`.
+
+---
+
 ## 2026-12-11 — Nyt plugin: Double Grit 1.01 (intet ændret i Pitch Bend Texture)
 
 - Brugeren: "Hvad kunne være et interessant plugin at skabe nu? Er vild med noget distortion, der bare lyder pisse lækkert, specielt på en vokal." Claude foreslog tre idéer: en vokal-saturator med "ren mætning", en pitch-følgende overtone-generator og en stereo-dobbelt-distortion.
