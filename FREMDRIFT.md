@@ -4,6 +4,14 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-16 — Spørgsmål: iPhone-mikrofonen direkte i DAW'en via kabel (intet bygget endnu; intet ændret i Pitch Bend Texture)
+
+- Brugeren: "Kan du lave et VST, hvor man bruge Iphone-mikrofonen direkte ind i sit DAW ved at forbinde sin telefon med et kabel, ligesom det er muligt fra Iphone til Logic pro? Der skal ikke installeres nogen form for app på telefonen. VST skal kunne få adgang til telefonens mikrofon og bruge den live."
+- Claude: ikke muligt præcis sådan på Windows. Logic-funktionen er macOS' Continuity Camera: på en Mac dukker iPhonen op som inputenheden "iPhone-mikrofon" i alle programmer, uden plugin, og telefonen låner kun mikrofonen ud til en Mac med samme Apple-konto (lukket protokol). Over USB giver en iPhone Windows kun fotos, opladning, internetdeling og synkronisering, ingen mikrofon. Pc'en har Apple Devices-appen og driveren "Apple Mobile Device Ethernet" (internetdeling over USB); ingen iPhone var tilsluttet.
+- Foreslået i stedet (venter på brugerens svar): et plugin med en lille indbygget server. Telefonen åbner en adresse i Safari (ingen app), tillader mikrofonen og sender lyden over kablet (internetdeling over USB) eller Wi-Fi ind på sporet. Ulemper: siden skal åbnes og mikrofonen tillades hver gang, en advarsel om et selvlavet certifikat første gang, skærmen skal være tændt med Safari fremme, og ca. 30-60 ms forsinkelse.
+
+---
+
 ## 2026-12-15 (3) — Sidechain Shaper 1.01 (i egen projektmappe; intet ændret i Pitch Bend Texture)
 
 - Brugeren: "1) volume må gerne kunne dykke endnu lavere ned. F.eks hele vejen til ikke-hørbar lyd. 2) Audio er lidt misforstået. Den skal ikke reagere på sin egen lyd og threshold, men reagere på det input, der er routet til kanalen. F.eks. signalet fra et kick på en anden kanal."
