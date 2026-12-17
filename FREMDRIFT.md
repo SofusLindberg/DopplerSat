@@ -4,6 +4,13 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-17 — Phone Mic 1.00 (i egen projektmappe; intet ændret i Pitch Bend Texture)
+
+- Brugeren svarede på forslaget nedenfor: "Ja, byg det", og midt i arbejdet: "Sørg for at skabe maksimal sikkerhed, så lyden fra mikofronen ikke kan høres nogle andre steder end i det valgte daw, og det kun er mig, der kan få adgang".
+- Lavet i `../PhoneMic` som "Phone Mic 1.00" (P100, installeret og verificeret med filhash): pluginnet serverer en side, som Safari åbner via QR-koden, og telefonens mikrofon spiller live på sporet over kablet. Sikkerhed: engangskode i QR-koden (kun med vinduet åbent) giver en nøgle bundet til telefonen, lytter kun på iPhonens eget net, kun https, streng CSP, lås efter 10 forkerte koder, Disconnect. Alle tests ALT OK; ikke prøvet med en rigtig iPhone endnu. Detaljer i `../PhoneMic/FREMDRIFT.md`.
+
+---
+
 ## 2026-12-16 — Spørgsmål: iPhone-mikrofonen direkte i DAW'en via kabel (intet bygget endnu; intet ændret i Pitch Bend Texture)
 
 - Brugeren: "Kan du lave et VST, hvor man bruge Iphone-mikrofonen direkte ind i sit DAW ved at forbinde sin telefon med et kabel, ligesom det er muligt fra Iphone til Logic pro? Der skal ikke installeres nogen form for app på telefonen. VST skal kunne få adgang til telefonens mikrofon og bruge den live."
