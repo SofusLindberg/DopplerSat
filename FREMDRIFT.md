@@ -4,6 +4,18 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-22 — Phone Mic 1.01 (i egen projektmappe; intet ændret i Pitch Bend Texture)
+
+- Brugeren: "Det virker både med kabel og trådløst med wifi. Sørg for, at forsinkelsen fra mikrofon til output i DAW forsvinder fuldstændigt eller bliver så lav som overhovedet muligt".
+- Lavet i `../PhoneMic` som "Phone Mic 1.01" (P101, installeret og verificeret med filhash):
+  - Auto Buffer holder den mindste buffer uden udfald og går ned uden hak.
+  - Telefonen sender sin lyd i mindre pakker, og netværket sender ACK'er straks.
+  - Vinduet viser forsinkelsen.
+  - Målt fra telefonsiden til pluginnets udgang: 45.0 → 8.9 ms ved en DAW-blok på 128 samples og 54.8 → 16.1 ms ved 480 samples.
+  - Detaljer i `../PhoneMic/FREMDRIFT.md`.
+
+---
+
 ## 2026-12-22 — Sidechain Shaper 1.02 (i egen projektmappe; intet ændret i Pitch Bend Texture)
 
 - Brugeren: "når jeg sidechainer/router et kick til en kanal med side-chain plugin, så ses indkommende volume fra kicket ikke i sidechain-pluginnet, se billede" og "sidechain-pluginnet skal kunne tage indkommende lyd som trigger til sidechain-waven i både Fl studio og Ableton Live".
