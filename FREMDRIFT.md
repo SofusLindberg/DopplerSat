@@ -4,6 +4,13 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-22 — Sidechain Shaper 1.03 + Sidechain Send 1.00 (i egen projektmappe; intet ændret i Pitch Bend Texture)
+
+- Brugeren: "Sørg samtidig for, at man inde i pluginnet kan vælge det ønskede input til sidechain" og "lav det sådan, at der slet ikke skal routes noget med kabler, men at pluginnet i sin dropdown menu kan tage ethvert spor som input til sin sidehcain, ligesom man kan i Ableton".
+- Lavet i `../SidechainShaper` som "Sidechain Shaper 1.03" (K103) og "Sidechain Send 1.00" (Z100), installeret og verificeret med filhash: menuen "Audio From" med sporenes navne (spor med Sidechain Send) og fire routede indgange, og en kort forklaring til FL Studio og Ableton Live. Prøvet i begge DAWs. Detaljer i `../SidechainShaper/FREMDRIFT.md`.
+
+---
+
 ## 2026-12-22 — Phone Mic 1.01 (i egen projektmappe; intet ændret i Pitch Bend Texture)
 
 - Brugeren: "Det virker både med kabel og trådløst med wifi. Sørg for, at forsinkelsen fra mikrofon til output i DAW forsvinder fuldstændigt eller bliver så lav som overhovedet muligt".
