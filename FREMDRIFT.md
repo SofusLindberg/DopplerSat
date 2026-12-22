@@ -4,6 +4,13 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-22 — Sidechain Shaper 1.02 (i egen projektmappe; intet ændret i Pitch Bend Texture)
+
+- Brugeren: "når jeg sidechainer/router et kick til en kanal med side-chain plugin, så ses indkommende volume fra kicket ikke i sidechain-pluginnet, se billede" og "sidechain-pluginnet skal kunne tage indkommende lyd som trigger til sidechain-waven i både Fl studio og Ableton Live".
+- Lavet i `../SidechainShaper` som "Sidechain Shaper 1.02" (K102, installeret og verificeret med filhash): et kick bliver ikke længere forvekslet med sporets egen lyd, og pluginnet viser selv trinene til FL Studio og Ableton Live. Prøvet i begge DAWs med nye testfiler i `../Sidechain Shaper DAW-test`. Detaljer i `../SidechainShaper/FREMDRIFT.md`.
+
+---
+
 ## 2026-12-17 — Phone Mic 1.00 (i egen projektmappe; intet ændret i Pitch Bend Texture)
 
 - Brugeren svarede på forslaget nedenfor: "Ja, byg det", og midt i arbejdet: "Sørg for at skabe maksimal sikkerhed, så lyden fra mikofronen ikke kan høres nogle andre steder end i det valgte daw, og det kun er mig, der kan få adgang".
