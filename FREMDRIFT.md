@@ -4,6 +4,13 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-25 — Phone Mic 1.08 (i egen projektmappe; intet ændret i Pitch Bend Texture)
+
+- Brugeren: "og hvis du kan gøre forsinkelsen endnu mindre, helt ned til ingen forsinkelse, så gør det".
+- Lavet i `../PhoneMic`: 1.08 (P108) med Turbo, der henter lyden så sent i DAW'ens blok, som det er forsvarligt. Målt med stemme uden → med: blok 480 13,8 → 9,2 ms, blok 128 5,8 → 5,1 ms, blok 64 4,8 → 4,3 ms. Detaljer i `../PhoneMic/FREMDRIFT.md`.
+
+---
+
 ## 2026-12-25 — Phone Mic 1.04 til 1.07 (i egen projektmappe; intet ændret i Pitch Bend Texture)
 
 - Brugeren: "medtag information i pluginnet til brugeren om, hvordan man skaber så lav forsinkelse mellem input og output som muligt" og "Lav endnu en runde, hvor du helt går forsinkelsen mellem input og output til at forsvinde. Gå hele den proces igennem 3 gange."
