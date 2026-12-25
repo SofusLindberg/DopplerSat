@@ -4,6 +4,13 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-25 — Phone Mic 1.04 til 1.07 (i egen projektmappe; intet ændret i Pitch Bend Texture)
+
+- Brugeren: "medtag information i pluginnet til brugeren om, hvordan man skaber så lav forsinkelse mellem input og output som muligt" og "Lav endnu en runde, hvor du helt går forsinkelsen mellem input og output til at forsvinde. Gå hele den proces igennem 3 gange."
+- Lavet i `../PhoneMic`: 1.04 (Help > Lowest delay med tjekliste) og tre runder som hver sin version, 1.05, 1.06 og 1.07 (P104-P107). Målt i realtid med stemme ved DAW-blok 128: 6,5 (1.04) → 5,5 ms (1.07), ved blok 480: 16,1 → 13,9 ms. Detaljer i `../PhoneMic/FREMDRIFT.md`.
+
+---
+
 ## 2026-12-25 — Phone Mic 1.02 og 1.03 (i egen projektmappe; intet ændret i Pitch Bend Texture)
 
 - Brugeren: "gør input fra mikrofon til output så hurtigt, som du overhovedet kan. Sørg for, at der INGEN forsinkelse er mellem input og output", "når du er færdig [...] Så gør du det igen" og "Det gør du i en ny gemt version, så jeg også selv kan mærke forskellen mellem de forskellige udgaver".
