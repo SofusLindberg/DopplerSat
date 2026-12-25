@@ -4,6 +4,13 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 ---
 
+## 2026-12-25 — Phone Mic 1.02 og 1.03 (i egen projektmappe; intet ændret i Pitch Bend Texture)
+
+- Brugeren: "gør input fra mikrofon til output så hurtigt, som du overhovedet kan. Sørg for, at der INGEN forsinkelse er mellem input og output", "når du er færdig [...] Så gør du det igen" og "Det gør du i en ny gemt version, så jeg også selv kan mærke forskellen mellem de forskellige udgaver".
+- Lavet i `../PhoneMic` som "Phone Mic 1.02" (P102, første runde) og "Phone Mic 1.03" (P103, anden runde), begge installeret og verificeret med filhash. Målt fra telefonsiden til pluginnets udgang ved DAW-blok 128: 9.1 (1.01) → 7.5 (1.02) → 6.9 ms (1.03). Ny knap Measure viser den rigtige forsinkelse fra mikrofon til højttaler. Detaljer i `../PhoneMic/FREMDRIFT.md`.
+
+---
+
 ## 2026-12-22 — Sidechain Shaper 1.03 + Sidechain Send 1.00 (i egen projektmappe; intet ændret i Pitch Bend Texture)
 
 - Brugeren: "Sørg samtidig for, at man inde i pluginnet kan vælge det ønskede input til sidechain" og "lav det sådan, at der slet ikke skal routes noget med kabler, men at pluginnet i sin dropdown menu kan tage ethvert spor som input til sin sidehcain, ligesom man kan i Ableton".
