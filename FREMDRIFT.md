@@ -8,6 +8,7 @@ Logbog over arbejdet på Doppler Saturator. Nyeste øverst. Claude skriver en ny
 
 - Brugeren: "og hvis du kan gøre forsinkelsen endnu mindre, helt ned til ingen forsinkelse, så gør det".
 - Lavet i `../PhoneMic`: 1.08 (P108) med Turbo, der henter lyden så sent i DAW'ens blok, som det er forsvarligt. Målt med stemme uden → med: blok 480 13,8 → 9,2 ms, blok 128 5,8 → 5,1 ms, blok 64 4,8 → 4,3 ms. Detaljer i `../PhoneMic/FREMDRIFT.md`.
+- Brugeren: "Start installationen". 1.08 er installeret ved siden af 1.00-1.07 og tjekket mod den byggede fil.
 
 ---
 
